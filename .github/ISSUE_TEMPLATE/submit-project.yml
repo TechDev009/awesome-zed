@@ -1,0 +1,61 @@
+name: Submit a Zed Project
+description: Suggest an open-source ZedPL repository, library, tool, or resource to be added to Awesome Zed and the interactive directory.
+title: "[Submit]: owner/repo"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your **ZedPL** project! Fill out the details below and we'll review it for the Awesome Zed index and interactive website.
+        *(Note: this list tracks the [ZedPL dataflow programming language](https://github.com/ZedPL/zedc), not Zed editor extensions.)*
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub Repository URL
+      description: Full URL to the public repository.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short Description
+      description: One concise sentence describing what it does. Keep it clear and factual.
+      placeholder: A pure-Zed incremental query engine with zero ambient capabilities.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which section fits your project best?
+      options:
+        - Official & Core
+        - Specification & Guides
+        - Standard & Core Libraries
+        - AI, ML & Verification
+        - Apps & Engines
+        - Reference Corpus
+        - Tooling & Packaging
+        - Benchmarks
+        - Learning & Visualizers
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Website / Demo URL (optional)
+      placeholder: https://example.com
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick Checklist
+      options:
+        - label: This project is built with or directly supports the ZedPL programming language (`ZedPL/zedc`), not the Zed code editor.
+          required: true
+        - label: The repository is public and has a README describing how to run or use it.
+          required: true
+        - label: "(Optional) I added the `zedpl` topic to my GitHub repository for automatic discovery."
+          required: false
