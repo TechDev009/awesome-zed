@@ -8,7 +8,7 @@
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-Explore%20Directory-0284c7?style=for-the-badge&logo=githubpages&logoColor=white)](https://techdev009.github.io/awesome-zed/) [![Submit a Repo](https://img.shields.io/badge/Submit%20a%20Repo-Get%20Listed-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TechDev009/awesome-zed/issues/new?template=submit-project.yml)
 
-![Official Repos](https://img.shields.io/badge/official%20repos-10-0284c7?style=flat-square) ![Indexed Entries](https://img.shields.io/badge/entries-103-4f46e5?style=flat-square) ![Zed Files](https://img.shields.io/badge/.zed%20files-19.6k-0369a1?style=flat-square) ![Lean 4](https://img.shields.io/badge/Lean%204%20files-1268-1e293b?style=flat-square) ![Core](https://img.shields.io/badge/core-v0.9.0-334155?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
+![Official Repos](https://img.shields.io/badge/official%20repos-10-0284c7?style=flat-square) ![Indexed Entries](https://img.shields.io/badge/entries-103-4f46e5?style=flat-square) ![Zed Files](https://img.shields.io/badge/.zed%20files-19.7k-0369a1?style=flat-square) ![Lean 4](https://img.shields.io/badge/Lean%204%20files-1268-1e293b?style=flat-square) ![Core](https://img.shields.io/badge/core-v0.9.0-334155?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
 
 [**Browse Website**](https://techdev009.github.io/awesome-zed/) · [Featured](#featured-spotlight) · [Categories](#contents) · [Quick Install](#installation) · [Official Spec](https://github.com/ZedPL/zedc/blob/main/design/README.md) · [zedpl.org](https://zedpl.org/)
 
@@ -22,7 +22,7 @@
 
 | Official Repos | Indexed Modules | `.zed` Source Files | Lean 4 Files | `c_vs_zed` Suites | Core Release |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **10** | **103** | **19,633** | **1268** | **739** | **`v0.9.0`** |
+| **10** | **103** | **19,695** | **1268** | **739** | **`v0.9.0`** |
 
 ## Interactive Website
 
@@ -50,14 +50,14 @@ zedc --version && zedi --version && zedsh --version
 
 | Project / Module | Category | Kind | Size / Files | Description |
 |---|---|---|---:|---|
-| **[zedc](https://zedpl.org/)** `official` | Official & Core | `repo` | ★ 369 | Self-hosted Zed dataflow compiler, verifier, formatter, LSP, 20-tool MCP server, native/WASM/GPU backends, and Perceus runtime. |
+| **[zedc](https://zedpl.org/)** `official` | Official & Core | `repo` | ★ 372 | Self-hosted Zed dataflow compiler, verifier, formatter, LSP, 20-tool MCP server, native/WASM/GPU backends, and Perceus runtime. |
 | **[make-no-mistakes](https://github.com/ZedPL/make-no-mistakes)** `official` | Tooling & Packaging | `repo` | ★ 116 | Hierarchical task-DAG methodology, LLM agent skill, and zero-Node native Rust live visualizer created to track Zed compiler engineering. |
 | **[libzed](https://github.com/ZedPL/libzed)** `official` | Standard & Core Libraries | `repo` | ★ 3 | Pure-Zed standard library organized across 44 domain packages with zero ambient capabilities by default (core, math, algo, text, net, crypto, ml, vfs). |
 | **[zed-benchmarks](https://github.com/ZedPL/zed-benchmarks)** `official` | Benchmarks | `repo` | ★ 2 | Reproducible cross-language compute (9x8 + bddicken) and multi-protocol HttpArena benchmarks with pure-Zed SVG charting via libzed.charting. |
 | **[Genie](https://github.com/ZedPL/genie)** `official` | Apps & Engines | `repo` | ★ 1 | Pure-Zed captive parallel browser engine with HTML/CSS/layout, ES2024+ Futamura-PE JS VM, Pareto-95 Web APIs, Wasm target, and CDP-free @eN DOM compaction. |
 | **[zedpl.org](https://zedpl.org/)** `official` | Learning & Visualizers | `repo` | ★ 0 | Interactive browser playground featuring 26 runnable lessons, live symbol hover inspector, Show values toggle, benchmarks gallery, and 3 visualizers. |
-| **[zed/selfhost](https://github.com/ZedPL/zedc/tree/main/zed/selfhost)** | Official & Core | `module` | 11642 `.zed` | Pure-Zed self-hosting compiler front-end, type/domain checker, partial evaluator, and IR pipeline. |
-| **[zed/backend](https://github.com/ZedPL/zedc/tree/main/zed/backend)** | Official & Core | `module` | 1466 `.zed` | Zero-SDK pure-Zed native backends and linkers targeting Linux/macOS/Windows x86_64 & aarch64, WASI Preview 1, and CUDA/SPIR-V GPUs. |
+| **[zed/selfhost](https://github.com/ZedPL/zedc/tree/main/zed/selfhost)** | Official & Core | `module` | 11691 `.zed` | Pure-Zed self-hosting compiler front-end, type/domain checker, partial evaluator, and IR pipeline. |
+| **[zed/backend](https://github.com/ZedPL/zedc/tree/main/zed/backend)** | Official & Core | `module` | 1475 `.zed` | Zero-SDK pure-Zed native backends and linkers targeting Linux/macOS/Windows x86_64 & aarch64, WASI Preview 1, and CUDA/SPIR-V GPUs. |
 | **[c_vs_zed Suite](https://github.com/ZedPL/zedc/tree/main/benchmarks/c_vs_zed)** | Benchmarks | `module` | 822 `.zed` | Massive comparative benchmark suite pitting pure Zed against GCC -O3 C across algorithms, crypto, compression, chess, audio, ML, and networking. |
 | **[zed.lib.math](https://github.com/ZedPL/zedc/tree/main/zed/lib/math)** | Standard & Core Libraries | `library` | 177 `.zed` | Exact number theory, linear algebra, floating-point utilities, and numerical analysis primitives in pure Zed. |
 | **[zed.lib.net](https://github.com/ZedPL/zedc/tree/main/zed/lib/net)** | Standard & Core Libraries | `library` | 127 `.zed` | Multi-protocol pure-Zed networking stack: HTTP/1.1, HTTP/2 + HPACK, HTTP/3 + QPACK over QUIC, gRPC, TLS 1.3, and WebSockets. |
@@ -77,19 +77,19 @@ zedc --version && zedi --version && zedsh --version
 
 ## Official & Core
 
-- **[zedc](https://zedpl.org/)** `official` — Self-hosted Zed dataflow compiler, verifier, formatter, LSP, 20-tool MCP server, native/WASM/GPU backends, and Perceus runtime. · ★ 369 · `18682 .zed` · `~6.5M LOC`
-- **[language-debugging-checklist](https://github.com/ZedPL/language-debugging-checklist)** `official` — A checklist for an LLM to follow to verify that a language implementation is complete, correct, and performant. · ★ 9
-- **[zed/selfhost](https://github.com/ZedPL/zedc/tree/main/zed/selfhost)** — Pure-Zed self-hosting compiler front-end, type/domain checker, partial evaluator, and IR pipeline. · `11642 .zed` · `~3.8M LOC`
-- **[zed/backend](https://github.com/ZedPL/zedc/tree/main/zed/backend)** — Zero-SDK pure-Zed native backends and linkers targeting Linux/macOS/Windows x86_64 & aarch64, WASI Preview 1, and CUDA/SPIR-V GPUs. · `1466 .zed` · `~575.4k LOC`
-- **[zed/prelude](https://github.com/ZedPL/zedc/tree/main/zed/prelude)** — Embedded standard prelude (core, math, text, algebras, linalg, codec, codec_text, codec_bin, coll_search). · `423 .zed` · `~155.7k LOC`
+- **[zedc](https://zedpl.org/)** `official` — Self-hosted Zed dataflow compiler, verifier, formatter, LSP, 20-tool MCP server, native/WASM/GPU backends, and Perceus runtime. · ★ 372 · `18744 .zed` · `~6.5M LOC`
+- **[language-debugging-checklist](https://github.com/ZedPL/language-debugging-checklist)** `official` — A checklist for an LLM to follow to verify that a language implementation is complete, correct, and performant. · ★ 22
+- **[zed/selfhost](https://github.com/ZedPL/zedc/tree/main/zed/selfhost)** — Pure-Zed self-hosting compiler front-end, type/domain checker, partial evaluator, and IR pipeline. · `11691 .zed` · `~3.8M LOC`
+- **[zed/backend](https://github.com/ZedPL/zedc/tree/main/zed/backend)** — Zero-SDK pure-Zed native backends and linkers targeting Linux/macOS/Windows x86_64 & aarch64, WASI Preview 1, and CUDA/SPIR-V GPUs. · `1475 .zed` · `~581.2k LOC`
+- **[zed/prelude](https://github.com/ZedPL/zedc/tree/main/zed/prelude)** — Embedded standard prelude (core, math, text, algebras, linalg, codec, codec_text, codec_bin, coll_search). · `427 .zed` · `~159.1k LOC`
 - **[zed/grammar](https://github.com/ZedPL/zedc/tree/main/zed/grammar)** — Normative PEG grammars (lexical.peg, syntax.peg, notation.peg) defining the exact Zed syntactic acceptance boundary. · `4 files` · `~1.3k LOC`
 
 ## Specification & Guides
 
-- **[ZED_AUTHORING_PROMPT](https://github.com/ZedPL/zedc/blob/main/design/ZED_AUTHORING_PROMPT.md)** — Canonical DotAssign idiomatic Zed quick-reference and LLM system prompt (also served verbatim by `zedc skill --full`). · `1 file` · `~2.0k LOC`
+- **[ZED_AUTHORING_PROMPT](https://github.com/ZedPL/zedc/blob/main/design/ZED_AUTHORING_PROMPT.md)** — Canonical DotAssign idiomatic Zed quick-reference and LLM system prompt (also served verbatim by `zedc skill --full`). · `1 file` · `~2.1k LOC`
 - **[Zed Specification Index](https://github.com/ZedPL/zedc/blob/main/design/README.md)** — Authoritative 7-part, 36-chapter specification map covering philosophy, PEG grammar, 7-generator kernel, set-theoretic types, Perceus runtime, and tooling. · `1 file` · `~496 LOC`
 - **[Part V — Compilation & Runtime](https://github.com/ZedPL/zedc/blob/main/design/05-compilation-and-runtime/README.md)** — ZIR, interleaved check+PE DAG, optimization certificates, native/WASM/GPU codegen, Perceus RC=1 reuse, Unified Memory Plan, and Futamura staging. · `12 files` · `~11.4k LOC`
-- **[Part III — Core Calculus & DBSP](https://github.com/ZedPL/zedc/blob/main/design/03-core-calculus-and-semantics/README.md)** — 7-generator kernel (fam, reindex, discard, fold, fix, gen, port), values, keypaths, DotAssign blocks, DBSP streams, and capability ports. · `9 files` · `~10.3k LOC`
+- **[Part III — Core Calculus & DBSP](https://github.com/ZedPL/zedc/blob/main/design/03-core-calculus-and-semantics/README.md)** — 7-generator kernel (fam, reindex, discard, fold, fix, gen, port), values, keypaths, DotAssign blocks, DBSP streams, and capability ports. · `9 files` · `~10.4k LOC`
 - **[Part IV — Types & Verification](https://github.com/ZedPL/zedc/blob/main/design/04-type-system-and-verification/README.md)** — Set-theoretic failure-as-data types, polynomial domain solvers, narrowing, units/taint/@cryptosafe facets, IEEE/approx numerics, and contracts. · `8 files` · `~8.3k LOC`
 - **[Part VI — Tooling, zedi & zedsh](https://github.com/ZedPL/zedc/blob/main/design/06-tooling-and-architecture/README.md)** — 6-layer acyclic compiler architecture, self-hosting bootstrap, zedi/zedsh shell semantics, and typed ${...} AST pattern matching. · `7 files` · `~5.7k LOC`
 - **[Part II — Lexical & Syntax](https://github.com/ZedPL/zedc/blob/main/design/02-lexical-and-syntax/README.md)** — UTF-8 NFC & Bidi ban, 36 keywords, PEG surface grammar, 15-tier expression ladder, kernel desugaring, and 110-col canonical formatting. · `4 files` · `~2.4k LOC`
@@ -98,22 +98,22 @@ zedc --version && zedi --version && zedsh --version
 
 ## Standard & Core Libraries
 
-- **[libzed](https://github.com/ZedPL/libzed)** `official` — Pure-Zed standard library organized across 44 domain packages with zero ambient capabilities by default (core, math, algo, text, net, crypto, ml, vfs). · ★ 3 · `487 .zed` · `~123.7k LOC`
-- **[zed.lib.math](https://github.com/ZedPL/zedc/tree/main/zed/lib/math)** — Exact number theory, linear algebra, floating-point utilities, and numerical analysis primitives in pure Zed. · `177 .zed` · `~72.4k LOC`
-- **[zed.lib.net](https://github.com/ZedPL/zedc/tree/main/zed/lib/net)** — Multi-protocol pure-Zed networking stack: HTTP/1.1, HTTP/2 + HPACK, HTTP/3 + QPACK over QUIC, gRPC, TLS 1.3, and WebSockets. · `127 .zed` · `~48.2k LOC`
+- **[libzed](https://github.com/ZedPL/libzed)** `official` — Pure-Zed standard library organized across 44 domain packages with zero ambient capabilities by default (core, math, algo, text, net, crypto, ml, vfs). · ★ 3 · `487 .zed` · `~124.0k LOC`
+- **[zed.lib.math](https://github.com/ZedPL/zedc/tree/main/zed/lib/math)** — Exact number theory, linear algebra, floating-point utilities, and numerical analysis primitives in pure Zed. · `177 .zed` · `~72.6k LOC`
+- **[zed.lib.net](https://github.com/ZedPL/zedc/tree/main/zed/lib/net)** — Multi-protocol pure-Zed networking stack: HTTP/1.1, HTTP/2 + HPACK, HTTP/3 + QPACK over QUIC, gRPC, TLS 1.3, and WebSockets. · `127 .zed` · `~48.3k LOC`
 - **[zed.lib.crypto](https://github.com/ZedPL/zedc/tree/main/zed/lib/crypto)** — Constant-time cryptographic primitives including SHA, BLAKE3, ChaCha20-Poly1305, AES-GCM, and @cryptosafe modules. · `56 .zed` · `~22.1k LOC`
 - **[zed.lib.gfx](https://github.com/ZedPL/zedc/tree/main/zed/lib/gfx)** — Pure-Zed graphics primitives, vector rendering, layout math, and GPU-friendly buffers. · `40 .zed` · `~17.7k LOC`
-- **[zed.lib.dataframe](https://github.com/ZedPL/zedc/tree/main/zed/lib/dataframe)** — Columnar dataframe operations, typed relational joins, and vectorized aggregations in pure Zed. · `14 .zed` · `~4.9k LOC`
-- **[zed.lib.db](https://github.com/ZedPL/zedc/tree/main/zed/lib/db)** — Embedded storage engines, B-tree indexes, WAL recovery, and relational query primitives. · `9 .zed` · `~3.9k LOC`
-- **[zed.lib.vrooom](https://github.com/ZedPL/zedc/tree/main/zed/lib/vrooom)** — High-throughput systems acceleration and low-latency runtime dataflow utilities. · `158 .zed` · `~60.9k LOC`
-- **[zed.lib.codec](https://github.com/ZedPL/zedc/tree/main/zed/lib/codec)** — Wire encoding/decoding, binary framing, and bijective serialization codecs in pure Zed. · `100 .zed` · `~40.7k LOC`
-- **[zed.lib.collections](https://github.com/ZedPL/zedc/tree/main/zed/lib/collections)** — High-performance immutable and RC=1 reusable containers, maps, sets, heaps, and indexed arenas. · `69 .zed` · `~28.4k LOC`
-- **[zed.lib.text](https://github.com/ZedPL/zedc/tree/main/zed/lib/text)** — RFC 3629 UTF-8 validation, string formatting, Unicode boundary helpers, and source-span utilities. · `60 .zed` · `~22.2k LOC`
-- **[zed.lib.algo](https://github.com/ZedPL/zedc/tree/main/zed/lib/algo)** — Core algorithmic building blocks: sorting, searching, and dynamic programming utilities. · `56 .zed` · `~20.9k LOC`
-- **[zed.lib.parse](https://github.com/ZedPL/zedc/tree/main/zed/lib/parse)** — Pure-Zed combinator and recursive-descent parsers for structured languages and data streams. · `50 .zed` · `~21.7k LOC`
-- **[zed.lib.graph](https://github.com/ZedPL/zedc/tree/main/zed/lib/graph)** — Flat CSR graph analytics: shortest paths, SCC, dominators, flows, spectral methods, and community detection. · `45 .zed` · `~19.0k LOC`
+- **[zed.lib.dataframe](https://github.com/ZedPL/zedc/tree/main/zed/lib/dataframe)** — Columnar dataframe operations, typed relational joins, and vectorized aggregations in pure Zed. · `14 .zed` · `~5.0k LOC`
+- **[zed.lib.db](https://github.com/ZedPL/zedc/tree/main/zed/lib/db)** — Embedded storage engines, B-tree indexes, WAL recovery, and relational query primitives. · `9 .zed` · `~4.0k LOC`
+- **[zed.lib.vrooom](https://github.com/ZedPL/zedc/tree/main/zed/lib/vrooom)** — High-throughput systems acceleration and low-latency runtime dataflow utilities. · `158 .zed` · `~61.1k LOC`
+- **[zed.lib.codec](https://github.com/ZedPL/zedc/tree/main/zed/lib/codec)** — Wire encoding/decoding, binary framing, and bijective serialization codecs in pure Zed. · `100 .zed` · `~40.9k LOC`
+- **[zed.lib.collections](https://github.com/ZedPL/zedc/tree/main/zed/lib/collections)** — High-performance immutable and RC=1 reusable containers, maps, sets, heaps, and indexed arenas. · `69 .zed` · `~28.5k LOC`
+- **[zed.lib.text](https://github.com/ZedPL/zedc/tree/main/zed/lib/text)** — RFC 3629 UTF-8 validation, string formatting, Unicode boundary helpers, and source-span utilities. · `60 .zed` · `~22.3k LOC`
+- **[zed.lib.algo](https://github.com/ZedPL/zedc/tree/main/zed/lib/algo)** — Core algorithmic building blocks: sorting, searching, and dynamic programming utilities. · `56 .zed` · `~21.0k LOC`
+- **[zed.lib.parse](https://github.com/ZedPL/zedc/tree/main/zed/lib/parse)** — Pure-Zed combinator and recursive-descent parsers for structured languages and data streams. · `50 .zed` · `~21.8k LOC`
+- **[zed.lib.graph](https://github.com/ZedPL/zedc/tree/main/zed/lib/graph)** — Flat CSR graph analytics: shortest paths, SCC, dominators, flows, spectral methods, and community detection. · `45 .zed` · `~19.2k LOC`
 - **[zed.lib.formats](https://github.com/ZedPL/zedc/tree/main/zed/lib/formats)** — Structured file and interchange format parsers/emitters built in pure Zed. · `31 .zed` · `~13.4k LOC`
-- **[zed.lib.format](https://github.com/ZedPL/zedc/tree/main/zed/lib/format)** — Pretty-printing, tabular layout, and structured formatting utilities. · `14 .zed` · `~4.7k LOC`
+- **[zed.lib.format](https://github.com/ZedPL/zedc/tree/main/zed/lib/format)** — Pretty-printing, tabular layout, and structured formatting utilities. · `14 .zed` · `~4.8k LOC`
 - **[zed.lib.time](https://github.com/ZedPL/zedc/tree/main/zed/lib/time)** — Monotonic durations, calendar arithmetic, and deterministic clock abstractions. · `11 .zed` · `~5.5k LOC`
 - **[zed.lib.compress](https://github.com/ZedPL/zedc/tree/main/zed/lib/compress)** — Pure-Zed compression codecs including DEFLATE/gzip, LZ4, Huffman, and FSE/ANS routines. · `10 .zed` · `~4.6k LOC`
 - **[zed.lib.sim](https://github.com/ZedPL/zedc/tree/main/zed/lib/sim)** — Deterministic simulation harnesses (VOPR-style) for reproducible testing of distributed systems. · `7 .zed` · `~2.0k LOC`
@@ -127,15 +127,15 @@ zedc --version && zedi --version && zedsh --version
 - **[zed.lib.path](https://github.com/ZedPL/zedc/tree/main/zed/lib/path)** — Cross-platform path normalization, joining, and safe resolution utilities. · `4 .zed` · `~1.4k LOC`
 - **[zed.lib.cli](https://github.com/ZedPL/zedc/tree/main/zed/lib/cli)** — Typed command-line argument parsing and structured CLI option helpers. · `4 .zed` · `~1.1k LOC`
 - **[zed.lib.data](https://github.com/ZedPL/zedc/tree/main/zed/lib/data)** — Core data modeling, validation, and transformation helpers. · `3 .zed` · `~1.4k LOC`
-- **[zed.lib.spatial](https://github.com/ZedPL/zedc/tree/main/zed/lib/spatial)** — Spatial indexing structures and geometric query helpers. · `2 .zed` · `~890 LOC`
-- **[zed.lib.prob](https://github.com/ZedPL/zedc/tree/main/zed/lib/prob)** — Probability distributions, statistical estimators, and sampling helpers. · `2 .zed` · `~880 LOC`
-- **[zed.lib.archive](https://github.com/ZedPL/zedc/tree/main/zed/lib/archive)** — Archive container reading/writing utilities (tar/zip-style packaging). · `2 .zed` · `~875 LOC`
-- **[zed.lib.ops](https://github.com/ZedPL/zedc/tree/main/zed/lib/ops)** — Low-level arithmetic, bitwise, and functional operator combinators. · `2 .zed` · `~796 LOC`
-- **[zed.lib.sync](https://github.com/ZedPL/zedc/tree/main/zed/lib/sync)** — Deterministic synchronization and CRDT/delta-state coordination helpers. · `2 .zed` · `~792 LOC`
-- **[zed.lib.encoding](https://github.com/ZedPL/zedc/tree/main/zed/lib/encoding)** — Base64, hex, percent-encoding, and text-safe wire representation utilities. · `2 .zed` · `~750 LOC`
+- **[zed.lib.spatial](https://github.com/ZedPL/zedc/tree/main/zed/lib/spatial)** — Spatial indexing structures and geometric query helpers. · `2 .zed` · `~895 LOC`
+- **[zed.lib.prob](https://github.com/ZedPL/zedc/tree/main/zed/lib/prob)** — Probability distributions, statistical estimators, and sampling helpers. · `2 .zed` · `~882 LOC`
+- **[zed.lib.archive](https://github.com/ZedPL/zedc/tree/main/zed/lib/archive)** — Archive container reading/writing utilities (tar/zip-style packaging). · `2 .zed` · `~878 LOC`
+- **[zed.lib.ops](https://github.com/ZedPL/zedc/tree/main/zed/lib/ops)** — Low-level arithmetic, bitwise, and functional operator combinators. · `2 .zed` · `~800 LOC`
+- **[zed.lib.sync](https://github.com/ZedPL/zedc/tree/main/zed/lib/sync)** — Deterministic synchronization and CRDT/delta-state coordination helpers. · `2 .zed` · `~794 LOC`
+- **[zed.lib.encoding](https://github.com/ZedPL/zedc/tree/main/zed/lib/encoding)** — Base64, hex, percent-encoding, and text-safe wire representation utilities. · `2 .zed` · `~753 LOC`
 - **[zed.lib.clock](https://github.com/ZedPL/zedc/tree/main/zed/lib/clock)** — Logical clocks (Lamport/vector) and causal ordering primitives. · `2 .zed` · `~644 LOC`
 - **[libzed.vfs](https://github.com/ZedPL/libzed/tree/main/src/vfs)** — Capability-scoped virtual filesystem abstractions with explicit PortCaps grants. · `23 .zed` · `~7.7k LOC`
-- **[libzed.geom](https://github.com/ZedPL/libzed/tree/main/src/geom)** — BVH/R-Tree spatial indices and GJK/convex-hull computational geometry. · `5 .zed` · `~1.7k LOC`
+- **[libzed.geom](https://github.com/ZedPL/libzed/tree/main/src/geom)** — BVH/R-Tree spatial indices and GJK/convex-hull computational geometry. · `5 .zed` · `~1.8k LOC`
 
 ## AI, ML & Verification
 
@@ -178,9 +178,9 @@ zedc --version && zedi --version && zedsh --version
 - **[homebrew-tap](https://github.com/ZedPL/homebrew-tap)** `official` — Official Homebrew tap distributing signed zedc, zedi, and zedsh binaries for macOS and Linux.
 - **[scoop-bucket](https://github.com/ZedPL/scoop-bucket)** `official` — Official Scoop bucket for installing the ZedPL toolchain on Windows.
 - **[setup-zed](https://github.com/ZedPL/setup-zed)** `official` — Official GitHub Action to install the ZedPL toolchain (zedc, zedi, zedsh) in CI workflows.
-- **[lsp_core & handlers](https://github.com/ZedPL/zedc/tree/main/zed/tooling/lsp_core)** — RP-DAG incremental Language Server core powering diagnostics, formatting, hover types, and typed AST search. · `19 .zed` · `~6.7k LOC`
+- **[lsp_core & handlers](https://github.com/ZedPL/zedc/tree/main/zed/tooling/lsp_core)** — RP-DAG incremental Language Server core powering diagnostics, formatting, hover types, and typed AST search. · `19 .zed` · `~6.8k LOC`
 - **[zedi REPL](https://github.com/ZedPL/zedc/tree/main/zed/tooling/repl)** — Interactive multi-line REPL module powering zedi ('Jedi') JIT script execution and exploration. · `18 .zed` · `~6.8k LOC`
-- **[doc_cover](https://github.com/ZedPL/zedc/tree/main/zed/tooling/doc_cover)** — Checked ZedDoc documentation coverage and verification tool. · `16 .zed` · `~5.8k LOC`
+- **[doc_cover](https://github.com/ZedPL/zedc/tree/main/zed/tooling/doc_cover)** — Checked ZedDoc documentation coverage and verification tool. · `16 .zed` · `~5.9k LOC`
 - **[live_evolve](https://github.com/ZedPL/zedc/tree/main/zed/tooling/live_evolve)** — Live code evolution and inverse-Futamura hot-reload tooling in pure Zed. · `9 .zed` · `~2.4k LOC`
 - **[VS Code Extension](https://github.com/ZedPL/zedc/tree/main/zed/tooling/vscode_ext)** — First-party VS Code extension wiring syntax highlighting and zedc lsp integration. · `26 files` · `~8.2k LOC`
 - **[TextMate Grammar](https://github.com/ZedPL/zedc/tree/main/editors/textmate)** — Official TextMate syntax grammar for Zed source files across compatible editors. · `7 files` · `~2.2k LOC`
@@ -189,13 +189,13 @@ zedc --version && zedi --version && zedsh --version
 ## Benchmarks
 
 - **[zed-benchmarks](https://github.com/ZedPL/zed-benchmarks)** `official` — Reproducible cross-language compute (9x8 + bddicken) and multi-protocol HttpArena benchmarks with pure-Zed SVG charting via libzed.charting. · ★ 2 · `305 .zed` · `~62.2k LOC`
-- **[c_vs_zed Suite](https://github.com/ZedPL/zedc/tree/main/benchmarks/c_vs_zed)** — Massive comparative benchmark suite pitting pure Zed against GCC -O3 C across algorithms, crypto, compression, chess, audio, ML, and networking. · `822 .zed` · `~502.7k LOC`
+- **[c_vs_zed Suite](https://github.com/ZedPL/zedc/tree/main/benchmarks/c_vs_zed)** — Massive comparative benchmark suite pitting pure Zed against GCC -O3 C across algorithms, crypto, compression, chess, audio, ML, and networking. · `822 .zed` · `~507.4k LOC`
 
 ## Learning & Visualizers
 
 - **[zedpl.org](https://zedpl.org/)** `official` — Interactive browser playground featuring 26 runnable lessons, live symbol hover inspector, Show values toggle, benchmarks gallery, and 3 visualizers.
 - **[Zed Wiki (12 Guides)](https://github.com/ZedPL/zedc/wiki)** — Comprehensive wiki ordered simplest-to-deepest: Multicore Dilemma, Features, CLI Reference, Partial Evaluation, Unified Memory Plan, Tooling/MCP, Verification, and Bootstrapping.
-- **[reactive_playground](https://github.com/ZedPL/zedc/tree/main/zed/tooling/reactive_playground)** — Pure-Zed reactive playground engine backing live execution and incremental inspection. · `4 .zed` · `~955 LOC`
+- **[reactive_playground](https://github.com/ZedPL/zedc/tree/main/zed/tooling/reactive_playground)** — Pure-Zed reactive playground engine backing live execution and incremental inspection. · `4 .zed` · `~956 LOC`
 - **[DAG Visualizer](https://zedpl.org/)** — Interactive value-dependency DAG visualizer on zedpl.org showing how Zed eliminates mutable places and derives parallelism.
 - **[Data & Stream Visualizer](https://zedpl.org/)** — Interactive visualizer illustrating collection transformations, streaming deltas, and incremental recomputation.
 - **[Installation & Packages](https://github.com/ZedPL/zedc/blob/main/INSTALL.md)** — Signed binary installation across macOS, Linux, Windows, Homebrew, COPR, .deb, Arch/Omarchy, Nix Flakes, Scoop, WinGet, Chocolatey, PyPI, and Docker.
